@@ -14,7 +14,7 @@ I build websites, mobile apps and automations, connecting interfaces with the sy
 | --- | --- |
 | [Meteo de les Illes](https://www.meteodelesilles.com/) | Weather forecasts, alerts and a community map for the Balearic Islands. |
 | [DOZE Burger & Drink](https://www.dozeburger.com/) | Restaurant website with menus, cakes, gift vouchers and contact. |
-| [Casal de Son Ferriol](https://casaldesonferriol.vercel.app/) | Activities, events and neighbourhood information in two languages. |
+| [Casal de Son Ferriol](https://sonferriol.net/) | Activities, events and neighbourhood information in two languages. |
 
 ## My toolkit
 
